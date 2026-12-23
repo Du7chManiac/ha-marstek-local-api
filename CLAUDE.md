@@ -26,7 +26,7 @@ python3 tools/release.py rc 1.2.0 --skip-github   # next RC
 python3 tools/release.py final 1.2.0 --push       # final release
 ```
 
-CI (`.github/workflows/validate.yml`) runs HACS validation and Home Assistant `hassfest`. Release validation (`release.yml`) checks that the manifest version equals the pushed git tag (without the leading `v`). Note: `release.yml` currently reads `custom_components/marstek/manifest.json` but the actual path is `custom_components/marstek_local_api/manifest.json` — fix the path before relying on that check.
+CI (`.github/workflows/validate.yml`) runs HACS validation and Home Assistant `hassfest`. Release validation (`release.yml`) checks that the version in `custom_components/marstek_local_api/manifest.json` equals the pushed git tag (without the leading `v`).
 
 ## Architecture
 
